@@ -1,0 +1,278 @@
+h1{ color: white;
+font-size:50px ; 
+padding-top: 80px;
+margin: 15px;
+}
+
+.volver {
+  text-align: left;      
+  margin: 30px ;
+}
+
+.volver a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.volver a:hover {
+  color: #eecad8;        
+}
+
+    
+button{
+    background-color: #3b1f47;
+}
+button:hover{
+    background-color: #3b1f47
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #c68ac0;
+    min-height: 110vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contacto {
+
+    display: flex;
+    justify-content: space-evenly;
+    padding: 100px;
+    gap: 80px;
+    padding-top: 10%;
+}
+.contacto h2{
+    color: #3b1f47;
+}
+
+/* COLUMNA DE TEXTO */
+.info-contacto {
+    max-width: 450px;
+}
+
+.info-contacto h2 {
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.info-contacto p {
+    color: #f9eef2;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* FORMULARIO */
+.formulario {
+    color: #3b1f47;
+    width: 100%;
+    max-width: 600px;
+}
+
+.fila-doble {
+    display: flex;
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+
+.campo label {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.campo input,
+.campo textarea {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 16px;
+    font-family: inherit;
+    color: #3b1f47;
+}
+
+/* BOTÓN */
+.btn-enviar {
+    background-color: #874f9a;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-enviar:hover {
+    background-color: #eecad8;
+}
+
+:root {
+  --dark-purple: #3b1f47;
+  --purple: #874f9a;
+  --light-purple: #c68ac0;
+  --rose: #eecad8;
+  --bg: #f9eef2;
+}
+
+  .contact{
+  background-color:#3b1f47;
+  margin-top: auto;
+    display: flex;
+    justify-content: center;
+  
+}
+
+.contacto-contenido {
+     margin-top: auto;
+    text-align: justify;
+    max-width: 600px;
+    width: 100%;
+    font-family: "poppin",sans-serif;
+    
+}
+
+.contact h2 {
+  color: #f9eef2;
+  font-family: "poppins",sans-serif
+  
+   
+    
+}
+
+.mail, .tel, .web {
+  color: #ffffff;
+padding-top: 12px;
+    font-size: 1rem;
+  
+  
+}
+
+
+.info-contacto h2{
+
+  animation: myAnim 1.8s ease-out forwards;
+
+}
+
+@keyframes myAnim {
+
+ from{
+    opacity: 1;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+}
+ 
+  
+@media (max-width: 480px) {
+
+
+  h1 {
+    font-size: 32px;
+    padding-top: 40px;
+    text-align: center;
+  }
+
+  .volver {
+    margin: 15px;
+  }
+
+  .volver a {
+    font-size: 16px;
+  }
+
+  
+  .contacto {
+    flex-direction: column;   
+    padding: 40px;
+    gap: 40px;
+  }
+
+  
+  .info-contacto {
+  
+    text-align: center;
+  }
+
+  .info-contacto h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+  }
+
+  .info-contacto p {
+    font-size: 16px;
+    text-align: justify;
+  }
+
+ 
+  .fila-doble {
+    flex-direction: column;  
+    gap: 0;
+  }
+
+  .campo input,
+  .campo textarea {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  
+  .btn-enviar {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+  }
+
+  
+  .contact {
+    padding: 30px 20px;
+  }
+
+  .contacto-contenido {
+    text-align: center;
+  }
+
+  .mail,
+  .tel,
+  .web {
+    font-size: 14px;
+  }
+}
+
+/* adaptación tablet */
+
+@media (max-width: 768px)
+{
+.contacto {
+    display: inline;
+
+
+}
+.contact h2{
+    font-size: 20px;
+}
+.formulario{
+    padding-top: 35px;
+}
+}
